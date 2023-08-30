@@ -1,0 +1,1 @@
+Euclid was a Greek mathematician who lived from 325 BC - 265 BC. He was often referred to as the "Father of Geometry." 
