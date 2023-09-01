@@ -2,6 +2,9 @@ Book II of Euclid's 13 book series, Elements, has been called "Geometric Algebra
 
 Consisting of 14 [propositions](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic/3.01%3A_Propositions_and_Logical_Operators), a sentence to which one and only one of the terms true or false can be meaningfully applied, the first ten propositions in Book II were written to be logically independent, while the remaining four propositions each depend on one of the first ten.
 
+#
+***The 14 Propositions***
+
 ![](https://www.claymath.org/library/historical/euclid/images/euclid_2_1.jpg)
 
 [Proposition 1](http://math.furman.edu/~jpoole/euclidselements/eubk2/prop01/prop1~1.htm).
