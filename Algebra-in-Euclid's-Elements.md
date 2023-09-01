@@ -1,1 +1,3 @@
-Desteni, add info here
+Book II of Euclid's 13 book series, Elements, has been called "Geometric Algebra." The algebraic equations interpreted in Book II are all quadratic equations, [since the geometry is plane geometry](https://mathcs.clarku.edu/~djoyce/java/elements/bookII/bookII.html#guide). 
+
+Consisting of 14 propositions, [a sentence to which one and only one of the terms true or false can be meaningfully applied.](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic/3.01%3A_Propositions_and_Logical_Operators)
