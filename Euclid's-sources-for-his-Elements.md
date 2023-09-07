@@ -9,3 +9,18 @@ In his article ["The Sources of Euclid"](https://www.jstor.org/stable/7258b680-9
 W.W. Rouse lists several probable sources in his book, ["A Short Account of the History of Mathematics"](https://archive.org/details/shortaccountofhi00ballrich/page/54/mode/2up).  Books I and II of Elements were likely sourced from Pythagoras, while III was probably from Hippocrates.  Book V was likely from Eudoxus, and Book X from Theatetus (he notes that this particular work has been lost).
 
 Of course, none of this is to say that Euclid did not contribute anything original to Elements.  In fact, as [David Wise](http://jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm) states in his article on Eudoxus' influence on Elements, among Euclid's contributions was to "add a new level of rigor to proofs".  The [World History Encyclopedia](https://www.worldhistory.org/Euclid/) goes on to say that he "presented geometry as an axiomatic system" and that he was the first known person to prove that there are infinitely many prime numbers. 
+
+
+
+***
+Work Cited
+
+The Sources of Euclid on JSTOR. (n.d.). www.jstor.org. Retrieved September 7, 2023, from https://www.jstor.org/stable/7258b680-99e5-3825-8e22-f9697254bf08?seq=1
+
+Ball, W. W. R. (Walter W. R., & University of California Libraries. (1915). A short account of the history of mathematics. In Internet Archive. London, Macmillan. https://archive.org/details/shortaccountofhi00ballrich/page/54/mode/2up
+
+‌Wise, David. “Eudoxus’ Influence on Euclid’s Elements with a Close Look at the Method of Exhaustion.” The University of Georgia, Department of Mathematics Education, The University of Georgia, [jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm](jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm). Accessed 7 Sept. 2023.
+
+Palmer, N. S. (2015, October 23). Euclid. World History Encyclopedia. https://www.worldhistory.org/Euclid/
+
+‌
