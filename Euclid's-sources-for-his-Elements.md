@@ -13,7 +13,7 @@ Of course, none of this is to say that Euclid did not contribute anything origin
 
 
 ***
-Work Cited
+**Work Cited**
 
 The Sources of Euclid on JSTOR. (n.d.). www.jstor.org. Retrieved September 7, 2023, from https://www.jstor.org/stable/7258b680-99e5-3825-8e22-f9697254bf08?seq=1
 
