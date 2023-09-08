@@ -6,7 +6,7 @@ By Généré avec la librairie GD de PHP, par Cortexd - Own work, Public Domain
 
 ***
 
-[Book VII of Euclid's Elements, Elementary Number Theory (Page 193),](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf) defines a variety of numbers and their relationship, such as even and odd number multiplication. Definition 8 defines "an even-times-even number [as] one measured by an even number according to an even number." Euclid continues by using Proof by Contradiction to explain why there are infinitely many prime numbers. 
+[Book VII of Euclid's Elements, Elementary Number Theory (Page 193),](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf) defines a variety of numbers and their relationship, such as even and odd number multiplication. Euclid continues by using Proof by Contradiction to explain why there are infinitely many prime numbers. 
 
 
 ![width-340_46BX3El](https://github.com/sjram3/Group-1-Wiki-Project/assets/143843045/4f3a10b6-238a-4422-9a28-cfb0fe1d6856)
