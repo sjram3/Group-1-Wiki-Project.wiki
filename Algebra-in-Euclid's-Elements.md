@@ -58,4 +58,6 @@ To construct a square equal to a given rectilineal figure.
 
 Euclid’s Elements, Book II, 8 May 2008, www.claymath.org/library/historical/euclid/book02.html. 
 
+Index of /~jpoole/Euclidselements/EUBK2, math.furman.edu/~jpoole/euclidselements/eubk2/. Accessed 8 Sept. 2023. 
+
 Joyce, David E. Euclid’s Elements, Book II, Clark University, 1996, mathcs.clarku.edu/~djoyce/java/elements/bookII/bookII.html#guide. 
