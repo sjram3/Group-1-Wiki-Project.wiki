@@ -56,7 +56,7 @@ To construct a square equal to a given rectilineal figure.
 
 “3.1: Propositions and Logical Operators.” Mathematics LibreTexts, Libretexts, 17 Aug. 2021, math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic/3.01%3A_Propositions_and_Logical_Operators. 
 
-Euclid’s Elements, Book II, 8 May 2008, www.claymath.org/library/historical/euclid/book02.html. 
+Euclid’s Elements, Book II, 8 May 2008, claymath.org/library/historical/euclid/book02.html. 
 
 Index of /~jpoole/Euclidselements/EUBK2, math.furman.edu/~jpoole/euclidselements/eubk2/. Accessed 8 Sept. 2023. 
 
