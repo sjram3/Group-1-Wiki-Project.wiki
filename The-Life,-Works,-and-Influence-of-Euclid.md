@@ -51,6 +51,5 @@ Shuttleworth, M. (2010, May 12). Euclid, the Father of Geometry. Explorable. Ret
 
 TheFamousPeople.com (n.d.). Euclid Biography. Retrieved September 7, 2023, from https://www.thefamouspeople.com/profiles/euclid-436.php
 
-# hello
 
 
