@@ -7,6 +7,8 @@ Consisting of 14 [propositions](https://math.libretexts.org/Bookshelves/Combinat
 
 ![](https://www.claymath.org/library/historical/euclid/images/euclid_2_1.jpg)
 
+_Image from_ [Euclid's Elements, Book II](www.claymath.org/library/historical/euclid/book02.html)
+
 [Proposition 1](http://math.furman.edu/~jpoole/euclidselements/eubk2/prop01/prop1~1.htm).
 If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut line and each of the segments.
 
