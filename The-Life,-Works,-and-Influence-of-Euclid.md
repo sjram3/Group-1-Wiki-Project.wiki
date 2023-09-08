@@ -27,9 +27,28 @@ With _Elements_, _Optics_ and _Phaenomena_ are works that has survived to this d
 
 # **Euclid's Influence**
 
+The reason that Euclid was so [influential](https://explorable.com/euclid#:~:text=Euclid's%20Influence,up%20until%20the%20present%20day.) is that his work is more than just an explanation of geometry or even of mathematics. His logic and his demand to prove all his theorems helped shape the ideas of western philosophers till this day. People consider _Elements_ as a [perfect example](https://www.worldhistory.org/Euclid/) of correct reasoning. 
 
-
+Apart from the _Elements_, Euclid also wrote works about astronomy, mirrors, optics, perspective and music theory, although many of his works are lost to posterity. Certainly, he can go down in history as one of the greatest mathematicians of all time, and he was certainly one of the giants upon whose shoulders Newton stood.
  
 ### **Citations**
+
+Barrow, I. (1660). Euclide's Elements [Photograph]. Mathematical Association of America. https://maa.org/press/periodicals/convergence/mathematical-treasures-isaac-barrows-edition-of-euclids-elements
+
+(1584). Euclid [Photograph]. Britannica. https://www.britannica.com/biography/Euclid-Greek-mathematician/images-videos
+
+(n.d.). Elements. History of Creativity. Retrieved September 7, 2023, from https://www.historyofcreativity.com/wid375/elements
+
+Euclid [Photograph]. History of Creativity. https://www.historyofcreativity.com/cid145/euclid
+
+Heath, T. L. (1908). The Thirteen Books of Euclid's Elements. University Press. https://www.wilbourhall.org/pdfs/Heath_Euclid_II.pdf
+
+O'Connor, J., & Robertson, E. (1999, January 1). Euclid of Alexandria. MacTutor. Retrieved September 7, 2023, from https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/
+
+Palmer, N. (2015, October 23). Euclid. World History Encyclopedia. Retrieved September 7, 2023, from https://www.worldhistory.org/Euclid/
+
+Shuttleworth, M. (2010, May 12). Euclid, the Father of Geometry. Explorable. Retrieved September 7, 2023, from https://explorable.com/euclid
+
+TheFamousPeople.com (n.d.). Euclid Biography. Retrieved September 7, 2023, from https://www.thefamouspeople.com/profiles/euclid-436.php
 
 
