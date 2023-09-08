@@ -31,7 +31,7 @@ The reason that Euclid was so [influential](https://explorable.com/euclid#:~:tex
 
 Apart from the _Elements_, Euclid also wrote works about astronomy, mirrors, optics, perspective, and music theory, although many of his works are lost to posterity. Certainly, he can go down in history as one of the greatest mathematicians of all time, and he was certainly one of the giants upon whose shoulders Newton stood.
  
-# **Citations**
+## **Citations**
 
 Barrow, I. (1660). Euclide's Elements [Photograph]. Mathematical Association of America. https://maa.org/press/periodicals/convergence/mathematical-treasures-isaac-barrows-edition-of-euclids-elements
 
