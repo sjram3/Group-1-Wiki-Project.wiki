@@ -1,13 +1,10 @@
-Number Theory, also known as Higher Arithmetic, can be explained as the interactions and relationships between groups of real numbers, especially integers. Essentially, number theory can be explained as asking questions or having inquiries about numbers. The relationship between the groups of numbers is best explained by using mathematical proofs. Number Theory was presented in Book VII of Euclid’s Elements and it's application is explained further in Book IX. 
+Number Theory, also known as Higher Arithmetic, can be explained as the interactions and relationships between groups of real numbers, especially integers. Essentially, number theory can be explained as asking questions or having inquiries about numbers. The relationship between the groups of numbers is best explained by using mathematical proofs. Number Theory was presented in Book VII of Euclid’s Elements and it's application is explained further in Book IX. In Books VII and IX we see the presence of Euclid's Theorem, which states that there are infinitely many prime numbers. He used [Proof by Contradiction](https://www.math-cs.gordon.edu/courses/mat231/notes/proof-contradiction.pdf) to prove why his theorem is true. 
 
 ![Spirale_Ulam_150](https://github.com/sjram3/Group-1-Wiki-Project/assets/143843045/90ea2044-5f52-4d1a-9b8e-239105c4b895)
 
 By Généré avec la librairie GD de PHP, par Cortexd - Own work, Public Domain
 
-***
-
-[Book VII of Euclid's Elements, Elementary Number Theory (Page 193),](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf) defines a variety of numbers and their relationship, such as even and odd number multiplication. Euclid continues by using Proof by Contradiction to explain why there are infinitely many prime numbers. 
-
+[Book VII of Euclid's Elements, Elementary Number Theory (Page 193),](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf) defines a variety of numbers and their relationship, such as even and odd number multiplication. 
 
 ![width-340_46BX3El](https://github.com/sjram3/Group-1-Wiki-Project/assets/143843045/4f3a10b6-238a-4422-9a28-cfb0fe1d6856)
 
@@ -48,4 +45,24 @@ PROPOSITION 15.
 If an unit measure any number, and another number measure any other number the same number of times, alternately also, the unit will measure the third number the same number of times that the second measures the fourth.
 For let the unit A measure any number BC, and let another number D measure any other number EF the same number of times; I say that, alternately also, the unit A measures the number D the same number of times that BC measures EF. For, since the unit A measures the number BC the same number of times that D measures EF, therefore, as many units as there are in BC, so many numbers equal to D are there in EF also. Let BC be divided into the units in it, BG, GH, HC, and EF into the numbers EK, KL, LF equal to D. Thus the multitude of BG, GH, HC will be equal to the multitude of EK, KL, LF. And, since the units BG, GH, HC are equal to one another, and the numbers EK, KL, LF are also equal to one another, while the multitude of the units BG, GH, HC is equal to the multitude of the numbers EK, KL, LF, therefore, as the unit BG is to the number EK, so will the unit GH be to the number KL, and the unit HC to the number LF. Therefore also, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents; [[VII. 12](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0086:id=elem.7.12)] therefore, as the unit BG is to the number EK, so is BC to EF. But the unit BG is equal to the unit A, and the number EK to the number D. Therefore, as the unit A is to the number D, so is BC to EF. Therefore the unit A measures the number D the same number of times that BC measures EF. Q. E. D.
 
-[Elements Book IX, Applications of Number Theory (Page 253)](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf)
+[Elements Book IX, Applications of Number Theory (Page 253)](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf), consists of 36 propositions that explain how number theory is applied. The propositions in Book IX can be attributed to the school of Pythagoras. 
+
+BOOK IX. PROPOSITION 7
+
+PROPOSITION 7. 
+If a composite number makes some (number by) multiplying some (other) number then the created (number) will be solid. For let the composite number A make C (by) multiplying some number B. I say that C is solid. For since A is a composite (number), it will be measured by some number. Let it be measured by D. And, as many times as D measures A, so many units let there be in E. Therefore, since D measures A according to the units in E, E has thus made A (by) multiplying D. And since A has made C (by) multiplying B, and A is the (number created) from (multiplying) D, E, the (number created) from (multiplying) D, E has thus made C (by) multiplying B. Thus, C is solid, and its sides are D, E, B. (Which is) the very thing it was required to show.
+
+
+***
+
+Works Cited
+
+Euclid’s elements of geometry - university of Texas at Austin. (n.d.-a). https://farside.ph.utexas.edu/Books/Euclid/Elements.pdf 
+
+File:Spirale Ulam 150.jpg - Wikimedia Commons. (n.d.-b). https://commons.wikimedia.org/wiki/File:Spirale_Ulam_150.jpg 
+
+Proof by contradiction - gordon college. (n.d.-c). https://www.math-cs.gordon.edu/courses/mat231/notes/proof-contradiction.pdf 
+
+Tate. (n.d.). “lecture diagram: ‘euclid’s elements of geometry’, book 5, Propositions 1 and 2”, Joseph Mallord William Turner, c.1817–28. https://www.tate.org.uk/art/artworks/turner-lecture-diagram-euclids-elements-of-geometry-book-5-propositions-1-and-2-d16997 
+
+Wikimedia Foundation. (2023, August 9). Euclid’s Theorem. Wikipedia. https://en.wikipedia.org/wiki/Euclid%27s_theorem#:~:text=Euclid’s%20theorem%20is%20a%20fundamental,several%20proofs%20of%20the%20theorem. 
