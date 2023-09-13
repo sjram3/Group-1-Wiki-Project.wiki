@@ -14,4 +14,4 @@ The project consists of Euclid and his famous work, _Elements_. Euclid is consid
 
 
 
-[The Life, Works, and Influence of Euclid](https://github.com/sjram3/Group-1-Wiki-Project/wiki/The-Life,-Works,-and-Influence-of-Euclid)
+# [The Life, Works, and Influence of Euclid](https://github.com/sjram3/Group-1-Wiki-Project/wiki/The-Life,-Works,-and-Influence-of-Euclid)
