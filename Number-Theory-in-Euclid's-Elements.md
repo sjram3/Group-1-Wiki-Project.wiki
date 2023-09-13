@@ -4,6 +4,10 @@ Number Theory, also known as Higher Arithmetic, can be explained as the interact
 
 By Généré avec la librairie GD de PHP, par Cortexd - Own work, Public Domain
 
+
+***
+
+### Book VII and IX of Euclid's Elements
 [Book VII of Euclid's Elements, Elementary Number Theory (Page 193),](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf) defines a variety of numbers and their relationship, such as even and odd number multiplication. 
 
 ![width-340_46BX3El](https://github.com/sjram3/Group-1-Wiki-Project/assets/143843045/4f3a10b6-238a-4422-9a28-cfb0fe1d6856)
@@ -54,8 +58,7 @@ If a composite number makes some (number by) multiplying some (other) number the
 
 
 ***
-
-Works Cited
+### Works Cited
 
 Euclid’s elements of geometry - university of Texas at Austin. (n.d.-a). https://farside.ph.utexas.edu/Books/Euclid/Elements.pdf 
 
