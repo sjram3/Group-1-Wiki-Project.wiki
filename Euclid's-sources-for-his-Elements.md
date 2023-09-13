@@ -24,7 +24,7 @@ Of course, none of this is to say that Euclid did not contribute anything origin
 
 
 ***
-**Works Cit*ed**
+**Works Cited**
 
 _Eudoxus_: Image. (n.d.). The Greatest Greeks. https://greatestgreeks.files.wordpress.com/2016/08/eudoxus.png?w=325&h=211
 
@@ -41,5 +41,3 @@ Ball, W. W. R. (Walter W. R., & University of California Libraries. (1915). _A s
 Mendell, H. R. (1998, July 20). _Eudoxus of Cnidus | Greek mathematician, astronomer & philosopher_. Encyclopedia Britannica. https://www.britannica.com/biography/Eudoxus-of-Cnidus
 
 Palmer, N. (2023). _Euclid_. World History Encyclopedia. https://www.worldhistory.org/Euclid/
-
-‌
