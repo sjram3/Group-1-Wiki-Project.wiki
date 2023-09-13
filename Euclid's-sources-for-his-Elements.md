@@ -26,14 +26,20 @@ Of course, none of this is to say that Euclid did not contribute anything origin
 ***
 **Works Cited**
 
-The Sources of Euclid on JSTOR. (n.d.). www.jstor.org. Retrieved September 7, 2023, from https://www.jstor.org/stable/7258b680-99e5-3825-8e22-f9697254bf08?seq=1
+_Eudoxus_: Image. (n.d.). The Greatest Greeks. https://greatestgreeks.files.wordpress.com/2016/08/eudoxus.png?w=325&h=211
 
-Ball, W. W. R. (Walter W. R., & University of California Libraries. (1915). A short account of the history of mathematics. In Internet Archive. London, Macmillan. https://archive.org/details/shortaccountofhi00ballrich/page/54/mode/2up
+_Hippocrates of Chios_: Image. (2020, February). The Story of Mathematics. https://www.storyofmathematics.com/wp-content/uploads/2020/02/hippocrates-bio-183x300.jpg
 
-‌Wise, David. “Eudoxus’ Influence on Euclid’s Elements with a Close Look at the Method of Exhaustion.” The University of Georgia, Department of Mathematics Education, The University of Georgia, [jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm](jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm). Accessed 7 Sept. 2023.
+Knapp, J. A. (n.d.). _Pythagoras_: Image. Wikipedia.org. https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pythagoras_knapp.jpg/317px-Pythagoras_knapp.jpg
 
-Eudoxus of Cnidus | Greek mathematician and astronomer. (2019). In Encyclopædia Britannica. https://www.britannica.com/biography/Eudoxus-of-Cnidus
+_The Sources of Euclid on JSTOR_. (n.d.). www.jstor.org. Retrieved September 7, 2023, from https://www.jstor.org/stable/7258b680-99e5-3825-8e22-f9697254bf08?seq=1
 
-‌Palmer, N. S. (2015, October 23). Euclid. World History Encyclopedia. https://www.worldhistory.org/Euclid/
+Ball, W. W. R. (Walter W. R., & University of California Libraries. (1915). _A short account of the history of mathematics_. In Internet Archive. London, Macmillan. https://archive.org/details/shortaccountofhi00ballrich/page/54/mode/2up
+
+‌Wise, David. _“Eudoxus’ Influence on Euclid’s Elements with a Close Look at the Method of Exhaustion.”_ The University of Georgia, Department of Mathematics Education, The University of Georgia, [jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm](jwilson.coe.uga.edu/EMT668/EMAT6680.F99/Wise/essay7/essay7.htm). Accessed 7 Sept. 2023.
+
+Mendell, H. R. (1998, July 20). _Eudoxus of Cnidus | Greek mathematician, astronomer & philosopher_. Encyclopedia Britannica. https://www.britannica.com/biography/Eudoxus-of-Cnidus
+
+Palmer, N. (2023). _Euclid_. World History Encyclopedia. https://www.worldhistory.org/Euclid/
 
 ‌
