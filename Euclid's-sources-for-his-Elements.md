@@ -3,15 +3,17 @@ Euclid’s Elements isn’t necessarily his original work.  In fact, evidence st
 
 ![Eudoxus](https://greatestgreeks.files.wordpress.com/2016/08/eudoxus.png?w=325&h=211)
 
-Eudoxus, from [The Greatest Greeks](https://greatestgreeks.files.wordpress.com/2016/08/eudoxus.png?w=325&h=211).  Arguably Euclid's most important influence.
+_Eudoxus, from [The Greatest Greeks](https://greatestgreeks.files.wordpress.com/2016/08/eudoxus.png?w=325&h=211).  Arguably Euclid's most important influence._
 
 ![Hippocrates of Chios](https://www.storyofmathematics.com/wp-content/uploads/2020/02/hippocrates-bio-183x300.jpg)
 
-Hippocrates of Chios, from [The Story of Mathematics](https://www.storyofmathematics.com/wp-content/uploads/2020/02/hippocrates-bio-183x300.jpg)
+_Hippocrates of Chios, from [The Story of Mathematics](https://www.storyofmathematics.com/wp-content/uploads/2020/02/hippocrates-bio-183x300.jpg)_
 
 ![Pythagoras](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pythagoras_knapp.jpg/317px-Pythagoras_knapp.jpg)
 
-Pythagoras, from [Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pythagoras_knapp.jpg/317px-Pythagoras_knapp.jpg)
+_Pythagoras, from [Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pythagoras_knapp.jpg/317px-Pythagoras_knapp.jpg)_
+
+***
 
 In his article ["The Sources of Euclid"](https://www.jstor.org/stable/7258b680-99e5-3825-8e22-f9697254bf08?seq=1) from the May 1937 edition of National Mathematics Magazine, Norman Rutt states that the structure of the book itself suggests that Elements is a compilation.  He says that “only a compiler can afford to spend his time defining notions which he never uses.”  He also points out that the propositional form Euclid employed was in use before he was even alive.  He notes that works from Aristotle bear resemblance to those from Euclid, indicating that Euclid’s style itself was borrowed.
 
