@@ -26,7 +26,7 @@ Of course, none of this is to say that Euclid did not contribute anything origin
 
 
 ***
-**Works Cited**
+### **Works Cited**
 
 _Eudoxus_: Image. (n.d.). The Greatest Greeks. https://greatestgreeks.files.wordpress.com/2016/08/eudoxus.png?w=325&h=211
 
