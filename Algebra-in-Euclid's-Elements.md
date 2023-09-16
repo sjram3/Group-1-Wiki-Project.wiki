@@ -127,31 +127,31 @@ _Image from_ [Book II, Proposition 14](http://math.furman.edu/~jpoole/euclidsele
 
 Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop01/prop1~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop02/prop2~1.htm, Accessed 14 Sept. 2023. 
+Book II-2 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop02/prop2~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop03/prop3~1.htm, Accessed 14 Sept. 2023.
+Book II-3 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop03/prop3~1.htm, Accessed 14 Sept. 2023.
  
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop04/prop4~1.htm, Accessed 14 Sept. 2023. 
+Book II-4 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop04/prop4~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop05/prop5~1.htm, Accessed 14 Sept. 2023.
+Book II-5 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop05/prop5~1.htm, Accessed 14 Sept. 2023.
  
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop06/prop6~1.htm, Accessed 14 Sept. 2023. 
+Book II-6 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop06/prop6~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop07/prop7~1.htm, Accessed 14 Sept. 2023. 
+Book II-7 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop07/prop7~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop08/prop8~1.htm, Accessed 14 Sept. 2023. 
+Book II-8 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop08/prop8~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop09/prop9~1.htm, Accessed 14 Sept. 2023. 
+Book II-9 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop09/prop9~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop10/prop10~1.htm, Accessed 14 Sept. 2023. 
+Book II-10 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop10/prop10~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop11/prop11~1.htm, Accessed 14 Sept. 2023. 
+Book II-11 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop11/prop11~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop12/prop12~1.htm, Accessed 14 Sept. 2023. 
+Book II-12 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop12/prop12~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop13/prop13~1.htm, Accessed 14 Sept. 2023. 
+Book II-13 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop13/prop13~1.htm, Accessed 14 Sept. 2023. 
 
-Book II-1 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop14/prop14~1.htm, Accessed 14 Sept. 2023. 
+Book II-14 page 1. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/prop14/prop14~1.htm, Accessed 14 Sept. 2023. 
 
 Euclid’s Elements, Book II. (2008, May 8). http://www.claymath.org/library/historical/euclid/book02.html, Accessed 8 Sept. 2023. 
 
