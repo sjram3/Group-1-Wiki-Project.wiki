@@ -2,8 +2,7 @@ Book II of Euclid's 13 book series, Elements, has been called "Geometric Algebra
 
 Consisting of 14 [propositions](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic/3.01%3A_Propositions_and_Logical_Operators), a sentence to which one and only one of the terms true or false can be meaningfully applied, the first ten propositions in Book II were written to be logically independent, while the remaining four propositions each depend on one of the first ten.
 
-#
-***The 14 Propositions***
+# **The 14 Propositions**
 
 ![](https://www.claymath.org/library/historical/euclid/images/euclid_2_1.jpg)
 
@@ -51,13 +50,12 @@ In acute-angled triangles the square on the side subtending the acute angle is l
 [Proposition 14](http://math.furman.edu/~jpoole/euclidselements/eubk2/prop14/prop14~1.htm).
 To construct a square equal to a given rectilineal figure.
 
-#
-***Works Cited***
+# **Works Cited**
 
-“3.1: Propositions and Logical Operators.” Mathematics LibreTexts, Libretexts, 17 Aug. 2021, math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic/3.01%3A_Propositions_and_Logical_Operators. 
+Euclid’s Elements, Book II. (2008, May 8). http://www.claymath.org/library/historical/euclid/book02.html, Accessed 8 Sept. 2023. 
 
-Euclid’s Elements, Book II, 8 May 2008, claymath.org/library/historical/euclid/book02.html. 
+Euclid’s Elements, Book II. Book II Propositions. (n.d.). http://math.furman.edu/~jpoole/euclidselements/eubk2/props.htm#proposition%202, Accessed 8 Sept. 2023. 
 
-Index of /~jpoole/Euclidselements/EUBK2, math.furman.edu/~jpoole/euclidselements/eubk2/. Accessed 8 Sept. 2023. 
+Joyce, D. E. (n.d.). Euclid’s Elements, Book II. https://mathcs.clarku.edu/~djoyce/java/elements/bookII/bookII.html#guide, Accessed 8 Sept. 2023. 
 
-Joyce, David E. Euclid’s Elements, Book II, Clark University, 1996, mathcs.clarku.edu/~djoyce/java/elements/bookII/bookII.html#guide. 
+Libretexts. (2021, August 17). 3.1: Propositions and Logical Operators. Mathematics LibreTexts. https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic/3.01%3A_Propositions_and_Logical_Operators, Accessed 8 Sept. 2023. 
